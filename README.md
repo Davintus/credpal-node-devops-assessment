@@ -16,7 +16,8 @@
 docker-compose up --build
 
 The application will be available at:
-👉http://localhost:3000
+👉ttp://localhost:3000
+```
 
 ## Containerization
 The application is containerized following Docker best practices:
@@ -26,6 +27,7 @@ The application is containerized following Docker best practices:
 - Non-root container user to improve security and enforce least-privilege execution
 
 - docker-compose is used to provide local development parity with production-style environments
+
 
 ## CI/CD Pipeline
 A GitHub Actions pipeline is configured and triggered on:
@@ -43,6 +45,7 @@ Pushes to main
 *Build Docker image*
 
 *Push the image to GitHub Container Registry (GHCR)*
+
 
 ## Secrets Management
 
@@ -65,6 +68,7 @@ Pushes to main
 
 The Terraform configuration is intentionally modular and minimal, focusing on clarity, maintainability, and production readiness rather than exhaustive resource definitions.
 
+
 ## Deployment Strategy
 
 *Rolling deployments are used to ensure zero downtime during application updates*
@@ -72,6 +76,7 @@ The Terraform configuration is intentionally modular and minimal, focusing on cl
 *Application health is validated using the /health endpoint*
 
 *Manual approval is required for production deployments using GitHub Environments, providing an additional governance checkpoint*
+
 
 ## Security Considerations
 
@@ -83,6 +88,7 @@ The Terraform configuration is intentionally modular and minimal, focusing on cl
 
 *Network access restricted using security groups and least-privilege rules*
 
+
 ## Observability
 
 *Application logs are written to stdout/stderr*
@@ -91,6 +97,7 @@ The Terraform configuration is intentionally modular and minimal, focusing on cl
 
 *Logs are designed to integrate with centralized logging solutions such as AWS CloudWatch*
 
+
 ## Assumptions & Trade-offs
 
 *Monitoring and autoscaling are described but not fully implemented to keep the assessment focused and time-bound*
@@ -98,6 +105,7 @@ The Terraform configuration is intentionally modular and minimal, focusing on cl
 *Managed cloud services are preferred to reduce operational overhead*
 
 *The solution prioritizes security, clarity, and delivery practices over exhaustive infrastructure detail*
+
 
 ## Final Note
 
